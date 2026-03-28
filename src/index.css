@@ -1,0 +1,14 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; color: #1a1a2e; background: #fafafa; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; } ul, ol { list-style: none; } img { max-width: 100%; display: block; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+:root {
+  --primary: #1a3a4a; --accent: #8fa8b7; --gold: #b8935a; --bg: #fafafa;
+  --surface: #fff; --text: #1a1a2e; --text-light: #5a6b7a; --text-muted: #8a9aa8;
+  --border: #e2e5e9; --heading: 'DM Serif Display', Georgia, serif;
+  --body: 'DM Sans', sans-serif; --max-w: 1200px;
+}
+::selection { background: rgba(184,147,90,0.2); }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
